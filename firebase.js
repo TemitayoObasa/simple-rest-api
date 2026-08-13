@@ -1,8 +1,3 @@
-// const KEY = require ("./serviceAccountKey.json");
-// const admin = require('firebase-admin');
-// require('dotenv').config();
-
-
 const admin = require("firebase-admin");
 require("dotenv").config();
 
