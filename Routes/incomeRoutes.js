@@ -1,0 +1,17 @@
+const express = require("express");
+
+const {
+    getIncome,
+    createIncome,
+    updateIncome,
+    deleteIncome
+} = require("../Controllers/incomeController");
+
+const router = express.Router();
+
+router.get("/", getIncome);
+router.post("/", createIncome);
+router.put("/:id", updateIncome);
+router.delete("/:id", deleteIncome);
+
+module.exports = router;
