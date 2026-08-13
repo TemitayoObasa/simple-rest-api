@@ -5,7 +5,7 @@ const {
     createIncome,
     updateIncome,
     deleteIncome
-} = require("../Controllers/incomeController");
+} = require("../controllers/incomeController");
 
 const router = express.Router();
 

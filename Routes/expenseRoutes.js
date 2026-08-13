@@ -5,7 +5,7 @@ const {
     createExpense,
     updateExpense,
     deleteExpense
-} = require("../Controllers/expenseController");
+} = require("../controllers/expenseController");
 
 const router = express.Router();
 
